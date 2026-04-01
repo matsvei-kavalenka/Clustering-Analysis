@@ -1,0 +1,5 @@
+Best algorithm: kmeans
+Parameters: {'k': 3.0}
+Silhouette: 0.1996
+Calinski-Harabasz: 940.4489
+Davies-Bouldin: 1.7658
